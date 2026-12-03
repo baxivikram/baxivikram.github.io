@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Philosophers Quest</title>
+<meta name="description" content="Philosophy for UPSC Optional, Essay & Ethics and UGC NET, taught in English and Hindi by Baxi Singh. Daily lectures, a free Android app, notes and e-books.">
+<meta property="og:title" content="Philosophers Quest: Journey from Knowledge to Wisdom">
+<meta property="og:description" content="Philosophy for UPSC Optional, Essay & Ethics and UGC NET. Daily lectures, a free Android app, notes and e-books.">
+<meta property="og:image" content="assets/img/app-feature.png">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#1c1d4a">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Crimson+Pro:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@400;500&family=Tiro+Devanagari+Hindi:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-chakra" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.2"/><path d="M14.2 12H21M13.56 13.56l4.8 4.8M12 14.2V21M10.44 13.56l-4.8 4.8M9.8 12H3M10.44 10.44l-4.8-4.8M12 9.8V3M13.56 10.44l4.8-4.8"/><g fill="currentColor" stroke="none"><circle cx="12" cy="1.8" r="1"/><circle cx="22.2" cy="12" r="1"/><circle cx="12" cy="22.2" r="1"/><circle cx="1.8" cy="12" r="1"/></g></symbol>
+    <symbol id="i-column" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M4.5 4.5h15M8 7.3h8"/><circle cx="6.4" cy="7.4" r="1.6"/><circle cx="17.6" cy="7.4" r="1.6"/><path d="M8.6 9v9.5M15.4 9v9.5M11 9.4v8.8M13 9.4v8.8M7.4 18.6h9.2M5.5 21h13"/></symbol>
+    <symbol id="i-temple" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M3 8.2L12 3l9 5.2zM3 10.4h18M5.6 11v7.6M9.9 11v7.6M14.1 11v7.6M18.4 11v7.6M2.6 19h18.8M2 21.4h20"/></symbol>
+    <symbol id="i-lotus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M12 3.6c2.2 2.6 2.2 6.6 0 9.8-2.2-3.2-2.2-7.2 0-9.8z"/><path d="M12 13.4c-1.4-3-3.9-4.6-6.6-4.7.1 2.9 2.6 4.9 6.6 4.7zM12 13.4c1.4-3 3.9-4.6 6.6-4.7-.1 2.9-2.6 4.9-6.6 4.7z"/><path d="M12 14.2c-3.2 0-6.6-1-8.6-3 .2 3.2 3.8 5.2 8.6 5.2s8.4-2 8.6-5.2c-2 2-5.4 3-8.6 3z"/><path d="M5 19.6h14M8 21.6h8" stroke-linecap="round"/></symbol>
+    <symbol id="i-diya" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path class="fl" d="M12 3.2c2.1 2.4 2.3 4.9 0 7.2-2.3-2.3-2.1-4.8 0-7.2z" fill="currentColor" fill-opacity=".35"/><path d="M3 13.2h18c0 3.4-4 5.8-9 5.8s-9-2.4-9-5.8zM21 13.2l1.5-1.4M9 19.2l-.8 2.2h7.6l-.8-2.2"/></symbol>
+    <symbol id="i-owl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M5.5 4.5l2.6 2.4a7 7 0 017.8 0l2.6-2.4V14a6.5 6.5 0 01-13 0z"/><circle cx="9.4" cy="11" r="2"/><circle cx="14.6" cy="11" r="2"/><circle cx="9.4" cy="11" r=".6" fill="currentColor"/><circle cx="14.6" cy="11" r=".6" fill="currentColor"/><path d="M12 13l-1 1.6h2zM9 21.5l1-1.5M15 21.5l-1-1.5"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/></symbol>
+    <symbol id="i-scroll" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M7 4h10.5A2.5 2.5 0 0120 6.5v11a2.5 2.5 0 01-2.5 2.5H7"/><path d="M7 4a2.5 2.5 0 00-2.5 2.5V8H9V6.5A2.5 2.5 0 007 4zM7 20a2.5 2.5 0 01-2.5-2.5V16H9v1.5"/><path d="M11.5 9h5.5M11.5 12h5.5M11.5 15h3.5"/></symbol>
+    <symbol id="i-scales" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M12 3v17M8 21h8M4.5 7h15M4.5 7L2 13a2.6 2.6 0 005 0zM19.5 7L17 13a2.6 2.6 0 005 0z"/><circle cx="12" cy="4.6" r="1.2" fill="currentColor"/></symbol>
+  </defs>
+</svg>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="assets/img/favicon.png" alt=""><span>Philosophers <b>Quest</b></span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="#learn">Learn</a>
+      <a href="#lectures">Lectures</a>
+      <a href="#app">App</a>
+      <a href="#books">Books</a>
+      <a href="#store">Notes</a>
+      <a href="#about">About</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Journey from Knowledge to <em>Wisdom</em></h1>
+      <p class="lead">Philosophy for UPSC Optional, Essay &amp; Ethics and UGC NET, from Plato to Nagarjuna. Taught from original notes, in English and हिंदी, by Baxi Singh.</p>
+      <div class="cta">
+        <a class="btn gold" href="https://www.youtube.com/@Philosophersquest"><span class="sym s-chakra"><svg><use href="#i-chakra"/></svg></span>Watch the lectures</a>
+        <a class="btn ghost" href="#learn"><span class="sym s-column"><svg><use href="#i-column"/></svg></span>Start a study path</a>
+      </div>
+      <div class="facts">
+        <div><b>4</b>new videos every day</div>
+        <div><b>2</b>languages, English &amp; Hindi</div>
+        <div><b>Free</b>Android study app</div>
+      </div>
+    </div>
+    <div class="lamp" aria-hidden="true">
+      <svg viewBox="0 0 400 400">
+        <defs>
+          <radialGradient id="glow" cx="50%" cy="46%" r="50%">
+            <stop offset="0" stop-color="#ffd27a" stop-opacity=".55"/>
+            <stop offset=".55" stop-color="#f0b45e" stop-opacity=".12"/>
+            <stop offset="1" stop-color="#f0b45e" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <circle cx="200" cy="200" r="200" fill="url(#glow)"/>
+        <g fill="none" stroke="#f0b45e">
+          <circle class="ring" cx="200" cy="200" r="150" stroke-width="1"/>
+          <circle class="ring" cx="200" cy="200" r="172" stroke-width=".7"/>
+          <circle class="ring" cx="200" cy="200" r="194" stroke-width=".5"/>
+        </g>
+        <g fill="#ffe2a3">
+          <circle cx="40" cy="70" r="1.6"/><circle cx="352" cy="58" r="1.2"/><circle cx="372" cy="250" r="1.8"/>
+          <circle cx="28" cy="300" r="1.2"/><circle cx="310" cy="370" r="1.4"/><circle cx="90" cy="368" r="1"/>
+        </g>
+      </svg>
+      <img src="assets/img/logo.png" alt="Philosophers Quest lotus lamp logo" width="512" height="512">
+    </div>
+  </div>
+</section>
+
+<section class="thought band" aria-label="Thought of the day">
+  <div class="wrap">
+    <p class="tag">Thought for today</p>
+    <div>
+      <blockquote id="q-text">The unexamined life is not worth living.</blockquote>
+      <cite id="q-src">Socrates, in Plato's Apology 38a (tr. Benjamin Jowett)</cite>
+    </div>
+    <button class="btn line" id="q-next" type="button"><span class="sym s-sun"><svg><use href="#i-sun"/></svg></span>Another thought</button>
+  </div>
+</section>
+
+<section class="band" id="learn">
+  <div class="wrap">
+    <div class="head">
+      <h2>Choose your study path</h2>
+      <p class="lead">Each path follows the UPSC and UGC NET syllabus: clear notes, key terms, previous years' questions and practice answers.</p>
+    </div>
+    <div class="paths">
+      <article class="card">
+        <div class="ic"><svg><use href="#i-column"/></svg></div>
+        <h3>Western Philosophy</h3>
+        <p>Plato and Aristotle, the Rationalists and Empiricists, Kant, Hegel, and twentieth-century analytic and continental thought.</p>
+        <a class="more" href="learn/western.html">Begin the path <svg class="mini"><use href="#i-chakra"/></svg></a>
+      </article>
+      <article class="card">
+        <div class="ic"><svg><use href="#i-chakra"/></svg></div>
+        <h3>Indian Philosophy</h3>
+        <p>Charvaka, Jainism, Buddhism, Nyaya-Vaisheshika, Samkhya-Yoga, Mimamsa and Vedanta, with a deep look at Madhyamaka and Shunyavada.</p>
+        <a class="more" href="learn/indian.html">Begin the path <svg class="mini"><use href="#i-chakra"/></svg></a>
+      </article>
+      <article class="card">
+        <div class="ic"><svg><use href="#i-scales"/></svg></div>
+        <h3>Ethics, Integrity &amp; Essay</h3>
+        <p>GS Paper IV and the Essay paper: ethical theories, thinkers, case studies and answer-writing that examiners reward.</p>
+        <a class="more" href="learn/ethics.html">Begin the path <svg class="mini"><use href="#i-chakra"/></svg></a>
+      </article>
+      <article class="card">
+        <div class="ic"><svg><use href="#i-temple"/></svg></div>
+        <h3>Socio-Political Philosophy</h3>
+        <p>Liberty, equality and justice; democracy and sovereignty; Gandhi, Ambedkar, Marx and Rawls, as Paper II asks.</p>
+        <a class="more" href="learn/socio-political.html">Begin the path <svg class="mini"><use href="#i-chakra"/></svg></a>
+      </article>
+      <article class="card">
+        <div class="ic"><svg><use href="#i-diya"/></svg></div>
+        <h3>Philosophy of Religion</h3>
+        <p>Proofs for God, the problem of evil, religious experience and language, liberation, and religious pluralism.</p>
+        <a class="more" href="learn/religion.html">Begin the path <svg class="mini"><use href="#i-chakra"/></svg></a>
+      </article>
+      <article class="card">
+        <div class="ic"><svg><use href="#i-scroll"/></svg></div>
+        <h3>UGC NET &amp; Logic</h3>
+        <p>The full Paper II syllabus with the Indian Knowledge System, plus classical and symbolic logic drills for Paper I.</p>
+        <a class="more" href="learn/ugc-net.html">Begin the path <svg class="mini"><use href="#i-chakra"/></svg></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band dark" id="lectures">
+  <div class="wrap">
+    <div class="head">
+      <h2>A new lesson, every single day</h2>
+      <p class="lead">The YouTube channel posts four videos daily, so you can learn in long form, revise in a minute, or study in Hindi.</p>
+    </div>
+    <div class="day">
+      <div class="slot"><div class="n">1</div><h3>English lecture</h3><p>An in-depth animated lecture built from original notes, with UPSC MCQs and Mains questions.</p></div>
+      <div class="slot"><div class="n">2</div><h3>English Short</h3><p>The day's big idea in under a minute, made for quick revision.</p></div>
+      <div class="slot"><div class="n">3</div><h3>हिंदी व्याख्यान</h3><p>The full lecture in Hindi, for Hindi-medium aspirants.</p></div>
+      <div class="slot"><div class="n">4</div><h3>Indian philosophy Short</h3><p>A visual Short on a concept from the darshanas.</p></div>
+    </div>
+    <div class="cta">
+      <a class="btn gold" href="https://www.youtube.com/@Philosophersquest?sub_confirmation=1"><span class="sym s-diya"><svg><use href="#i-diya"/></svg></span>Subscribe on YouTube</a>
+      <a class="btn ghost" href="https://www.instagram.com/baxiphilosophersquest/"><span class="sym s-owl"><svg><use href="#i-owl"/></svg></span>Follow on Instagram</a>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="app">
+  <div class="wrap app">
+    <img src="assets/img/app-feature.png" alt="Philosophers Quest app: UPSC Philosophy, Ethics and UGC NET" width="1024" height="500" loading="lazy">
+    <div>
+      <h2>Your philosophy classroom, in your pocket</h2>
+      <p class="lead">The Philosophers Quest Android app brings the whole course together, free.</p>
+      <ul class="ticks">
+        <li>UPSC Optional, Essay &amp; Ethics, and UGC NET in one place</li>
+        <li>Syllabus, notes, videos and previous years' questions for every section</li>
+        <li>Digitised handwritten notes, in English and Hindi</li>
+        <li>Sample answers to see how model Mains answers are written</li>
+      </ul>
+      <a class="btn gold" href="https://play.google.com/store/apps/details?id=com.philosophersquest.app"><span class="sym s-lotus"><svg><use href="#i-lotus"/></svg></span>Get it on Google Play</a>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="books" style="background:var(--panel)">
+  <div class="wrap">
+    <div class="head shelf-nav">
+      <div>
+        <h2>Books for living wisely</h2>
+        <p class="lead">The Buddha, the Gita and the Stoics, applied to the problems we all face. Available on Kindle.</p>
+      </div>
+      <div class="arrows">
+        <button type="button" id="b-prev" aria-label="Previous books"><svg><use href="#i-chakra"/></svg><b>‹</b></button>
+        <button type="button" id="b-next" aria-label="Next books"><svg><use href="#i-chakra"/></svg><b>›</b></button>
+      </div>
+    </div>
+    <div class="shelf" id="shelf"></div>
+    <a class="btn line" href="https://www.amazon.in/s?k=Baxi+Singh&amp;i=digital-text"><span class="sym s-scroll"><svg><use href="#i-scroll"/></svg></span>See all books on Amazon.in</a>
+  </div>
+</section>
+
+<section class="band" id="store">
+  <div class="wrap">
+    <div class="head">
+      <h2>Notes and question banks</h2>
+      <p class="lead">Exam-ready PDFs, written for the UPSC pattern. Instant download through Gumroad.</p>
+    </div>
+    <div class="store" id="store-list"></div>
+    <p class="legal">All notes are the copyrighted work of Philosophers Quest. Copying or resharing them is an offence.</p>
+    <p style="margin-top:20px"><a class="btn line" href="https://baxivikram.gumroad.com"><span class="sym s-temple"><svg><use href="#i-temple"/></svg></span>Visit the full store</a></p>
+  </div>
+</section>
+
+<section class="band" id="about" style="background:var(--panel)">
+  <div class="wrap about">
+    <div>
+      <h2>Meet your teacher</h2>
+      <blockquote style="margin-top:24px">Journey from Knowledge to Wisdom.</blockquote>
+    </div>
+    <div>
+      <p class="lead" style="margin-top:0">I'm Baxi Singh, an Indian Air Force veteran of 19 years and a philosophy scholar. I built Philosophers Quest so every aspirant, in any town and in either language, can learn philosophy clearly and deeply.</p>
+      <div class="creds">
+        <div class="cred"><b>99 percentile</b><span>UGC NET, Philosophy</span></div>
+        <div class="cred"><b>98 percentile</b><span>UGC NET, Indian Knowledge System</span></div>
+        <div class="cred"><b>MA Philosophy</b><span>IGNOU</span></div>
+        <div class="cred"><b>Research scholar</b><span>Buddhist philosophy: Mahayana and Shunyavada</span></div>
+        <div class="cred"><b>19 years</b><span>Indian Air Force veteran</span></div>
+        <div class="cred"><b>Author</b><span>Six Kindle books on practical wisdom</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="brand" href="#top" style="padding:0"><img src="assets/img/favicon.png" alt=""><span>Philosophers <b>Quest</b></span></a>
+      <p style="margin-top:12px;font-size:15px">Journey from Knowledge to Wisdom. Philosophy for UPSC, Essay &amp; Ethics and UGC NET.</p>
+    </div>
+    <div>
+      <h4>Learn</h4>
+      <a href="learn/western.html">Western Philosophy</a>
+      <a href="learn/indian.html">Indian Philosophy</a>
+      <a href="learn/ethics.html">Ethics &amp; Essay</a>
+      <a href="learn/ugc-net.html">UGC NET</a>
+    </div>
+    <div>
+      <h4>Follow</h4>
+      <a href="https://www.youtube.com/@Philosophersquest">YouTube</a>
+      <a href="https://www.instagram.com/baxiphilosophersquest/">Instagram</a>
+      <a href="https://baxivikram.gumroad.com">Gumroad store</a>
+    </div>
+    <div>
+      <h4>About</h4>
+      <a href="#about">About Baxi Singh</a>
+      <a href="https://baxivikram.github.io/philosophers-quest-privacy/">Privacy policy</a>
+    </div>
+  </div>
+  <div class="base"><span>© 2026 Philosophers Quest. All rights reserved.</span><span>Made in Firozpur, Punjab</span></div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
