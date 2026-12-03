@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://baxivikram.github.io/sitemap.xml
